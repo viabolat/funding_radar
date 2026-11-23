@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-16T13:24:10",
+  "generated_at": "2026-11-23T15:44:14",
   "calls": [
     {
       "call_id": "adieuronest:apeluri-orizont-europa-2027-clusterul-1-sanatate-14-topicuri",
@@ -206,7 +206,7 @@
       "source": "adieuronest",
       "title": "Investiții în infrastructura publică a cabinetelor medicale școlare, inclusiv a cabinetelor medicale stomatologice din cadrul unităților de învățământ publice pentru asigurarea accesului copiilor și tinerilor care urmează o formă de învățământ la servicii de calitate (reabilitare/modernizare/dotare)",
       "programme": "Programul Sănătate",
-      "deadline": "2026-11-16",
+      "deadline": "2026-12-03",
       "announced": false,
       "budget": "Data deschiderii: 27 martie 2026 17:00 Data închiderii: 16 noiembrie 2026 17:00",
       "tags": [
@@ -220,25 +220,6 @@
       "match_reason": "Cuvinte cheie potrivite „sănătate”, „medical”.",
       "link": "https://oportunitati-ue.gov.ro/apel/investitii-in-infrastructura-publica-a-cabinetelor-medicale-scolare-inclusiv-a-cabinetelor-medicale-stomatologice-din-cadrul-unitatilor-de-invatamant-publice-pentru-asigurarea-accesului-copiilor-si/",
       "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:masuri-integrate-de-sprijin-pentru-familiile-monoparentale-v",
-      "source": "adieuronest",
-      "title": "Măsuri integrate de sprijin pentru familiile monoparentale vulnerabile din România",
-      "programme": "Programul Incluziune și Demnitate Socială",
-      "deadline": "2026-11-16",
-      "announced": false,
-      "budget": "65.349.654 €",
-      "tags": [
-        "autoritati",
-        "companii",
-        "incluziune",
-        "ong",
-        "universitati"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://mfe.gov.ro/ghiduri_pids/masuri-integrate-de-sprijin-pentru-familiile-monoparentale-vulnerabile-din-romania/",
-      "first_seen": "2026-10-26"
     },
     {
       "call_id": "adieuronest:poids-ghidul-solicitantului-aferent-apelului-asistenta-tehni",
@@ -395,25 +376,6 @@
       "match_reason": "Cuvinte cheie potrivite „sănătate”, „ong”.",
       "link": "https://startong.ro/",
       "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:systemeu-sprijin-terte-parti-inovare-interregionala-2026",
-      "source": "adieuronest",
-      "title": "SYSTEMEU — sprijin financiar pentru terțe părți: inovare interregională în sănătate, energie și mobilitate",
-      "programme": "Proiectul SYSTEMEU (finanțare în cascadă)",
-      "deadline": "2026-11-16",
-      "announced": false,
-      "budget": "750.000 € proiecte mici; 1.100.000 € proiecte de nivel mediu; 2.200.000 € proiecte flagship; maximum 600.000 € cumulat pe organizație / pro…",
-      "tags": [
-        "autoritati",
-        "companii",
-        "ong",
-        "sănătate",
-        "universitati"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
-      "link": "https://www.fonduri-structurale.ro/finantari",
-      "first_seen": "2026-10-05"
     },
     {
       "call_id": "adieuronest:united-way-romania-selectie-parteneri-ong",
