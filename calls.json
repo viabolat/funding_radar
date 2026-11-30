@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-23T15:44:14",
+  "generated_at": "2026-11-30T16:38:19",
   "calls": [
     {
       "call_id": "adieuronest:apeluri-orizont-europa-2027-clusterul-1-sanatate-14-topicuri",
@@ -78,22 +78,6 @@
       "first_seen": "2026-09-07"
     },
     {
-      "call_id": "adieuronest:fier-es-sprijin-activisti-lgbtqia-osc",
-      "source": "adieuronest",
-      "title": "FIER·ES — sprijin pentru activiștii LGBTQIA+, membrii OSC și organizațiile societății civile",
-      "programme": "ERIM (Equal Rights and Independent Media), cu cofinanțare de la Agence française de développement",
-      "deadline": null,
-      "announced": false,
-      "budget": "2.300 € (Lotul 2); 500 € (Lotul 1)",
-      "tags": [
-        "ong",
-        "sănătate mintal"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate mintal”.",
-      "link": "https://civic.md/anunturi/granturi/89956-apel-de-participare-sprijin-destinat-activistilor-lgbtqia-membrilor-osc-si-osc-urilor-lot-1-si-2.html",
-      "first_seen": "2026-09-07"
-    },
-    {
       "call_id": "adieuronest:fondul-pentru-fapte-bune-fundatia-vodafone-romania",
       "source": "adieuronest",
       "title": "Fondul pentru Fapte Bune – Fundația Vodafone România",
@@ -167,6 +151,42 @@
       "first_seen": "2026-09-07"
     },
     {
+      "call_id": "adieuronest:ghidul-solicitantului-sprijin-pentru-autoritatile-pu-4",
+      "source": "adieuronest",
+      "title": "Ghidul solicitantului “Sprijin pentru autoritățile publice locale in vederea asigurării de locuințe sociale pentru persoanele vulnerabile – ITI Microregiunea Țara Făgărașului”",
+      "programme": "Programul Incluziune și Demnitate Socială",
+      "deadline": "2026-11-30",
+      "announced": false,
+      "budget": "Data deschiderii: 31 martie 2026 00:00 Data închiderii: 31 august 2026 16:00",
+      "tags": [
+        "autoritati",
+        "companii",
+        "incluziune",
+        "ong",
+        "universitati"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-autoritatile-publice-locale-in-vederea-asigurarii-de-locuinte-sociale-pentru-persoanele-vulnerabile-iti-microregiunea-tara-fagarasului/",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "call_id": "adieuronest:granturi-de-functionare-pentru-organizatiile-neguvernamental",
+      "source": "adieuronest",
+      "title": "Granturi de funcționare pentru organizațiile neguvernamentale din domeniul sănătății — 2027",
+      "programme": "Programul UE pentru sănătate (EU4Health) 2021-2027",
+      "deadline": "2027-01-19",
+      "announced": false,
+      "budget": "1,8 milioane euro",
+      "tags": [
+        "ong",
+        "sanatate",
+        "sănătate"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
+      "link": "https://hadea.ec.europa.eu/",
+      "first_seen": "2026-11-30"
+    },
+    {
       "call_id": "adieuronest:in-stare-de-bine-granturi-kaufland-romania-pentru-ong-uri",
       "source": "adieuronest",
       "title": "În stare de bine – granturi Kaufland România pentru ONG-uri",
@@ -220,6 +240,24 @@
       "match_reason": "Cuvinte cheie potrivite „sănătate”, „medical”.",
       "link": "https://oportunitati-ue.gov.ro/apel/investitii-in-infrastructura-publica-a-cabinetelor-medicale-scolare-inclusiv-a-cabinetelor-medicale-stomatologice-din-cadrul-unitatilor-de-invatamant-publice-pentru-asigurarea-accesului-copiilor-si/",
       "first_seen": "2026-09-07"
+    },
+    {
+      "call_id": "adieuronest:noul-bauhaus-european-2026-experienta-locuitorilor-si-sanata",
+      "source": "adieuronest",
+      "title": "Noul Bauhaus European 2026 — experiența locuitorilor și sănătatea în cartiere",
+      "programme": "Orizont Europa — Facilitatea Noul Bauhaus European",
+      "deadline": "2026-12-01",
+      "announced": false,
+      "budget": "aproximativ 5 milioane euro per proiect / project (total 15 milioane euro (buget indicativ))",
+      "tags": [
+        "autoritati",
+        "cercetare",
+        "sanatate",
+        "sănătate"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
+      "link": "https://new-european-bauhaus.europa.eu/calls-proposals_en",
+      "first_seen": "2026-11-30"
     },
     {
       "call_id": "adieuronest:poids-ghidul-solicitantului-aferent-apelului-asistenta-tehni",
@@ -293,6 +331,42 @@
       "match_reason": "Cuvânt cheie potrivit „sănătate”.",
       "link": "https://mfe.gov.ro/ghiduri-ms/",
       "first_seen": "2026-11-09"
+    },
+    {
+      "call_id": "adieuronest:servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varst-2",
+      "source": "adieuronest",
+      "title": "Servicii de îngrijire la domiciliu pentru persoanele vârstnice — ITI Microregiunea Țara Făgărașului",
+      "programme": "Programul Incluziune și Demnitate Socială 2021-2027",
+      "deadline": "2027-01-15",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "autoritati",
+        "incluziune",
+        "ong",
+        "social"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/41790/pids-s-a-relansat-apelul-pentru-serviciile-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-microregiunea-tara-fagarasului",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "call_id": "adieuronest:servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varstni",
+      "source": "adieuronest",
+      "title": "Servicii de îngrijire la domiciliu pentru persoanele vârstnice — ITI Moții, Țara de Piatră",
+      "programme": "Programul Incluziune și Demnitate Socială 2021-2027",
+      "deadline": "2027-01-15",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "autoritati",
+        "incluziune",
+        "ong",
+        "social"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/41777/pids-a-fost-relansat-apelul-pentru-serviciile-de-ingrijire-la-domiciliu-pentru-persoanele-varstnice-iti-motii-tara-de-piatra",
+      "first_seen": "2026-11-30"
     },
     {
       "call_id": "adieuronest:sprijin-pentru-familii-monoparentale-iti-microregiunea-tara-",
@@ -393,6 +467,51 @@
       "match_reason": "Cuvânt cheie potrivit „ong”.",
       "link": "https://www.unitedway.ro/",
       "first_seen": "2026-09-07"
+    },
+    {
+      "call_id": "eu_sedia:EU4H-2027-SANTE-01-PJ-02",
+      "source": "eu_sedia",
+      "title": "Call for proposals to address the broader impacts of social media on health and well-being, focusing on the mental health of children and young people (DG SANTE) - DP-g-26-10",
+      "programme": "EU4Health",
+      "deadline": "2027-02-24",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "mental health"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „mental health”.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-02",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "call_id": "eu_sedia:EU4H-2027-SANTE-01-PJ-03",
+      "source": "eu_sedia",
+      "title": "Call for proposals to support dissemination and evaluating the awareness level of the 5th edition of the European Code Against Cancer (DG SANTE) - CR/CV&NCD-g-26-13",
+      "programme": "EU4Health",
+      "deadline": "2027-02-24",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "cancer"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „cancer”.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-03",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "call_id": "eu_sedia:EU4H-2027-SANTE-01-PJ-04",
+      "source": "eu_sedia",
+      "title": "Call for proposals to support the continued implementation and sustainability of the inter-specialty cancer training programme (DG SANTE) - CR/CV&NCD-g-26-14",
+      "programme": "EU4Health",
+      "deadline": "2027-02-24",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "cancer"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „cancer”.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-04",
+      "first_seen": "2026-11-30"
     },
     {
       "call_id": "eu_sedia:HORIZON-BRIDGING-2027-02-05",
