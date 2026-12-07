@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T16:38:19",
+  "generated_at": "2026-12-07T16:42:50",
   "calls": [
     {
       "call_id": "adieuronest:apeluri-orizont-europa-2027-clusterul-1-sanatate-14-topicuri",
@@ -39,23 +39,6 @@
       ],
       "match_reason": "Cuvânt cheie potrivit „sănătate”.",
       "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11268",
-      "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:dlrc-fise-de-proiecte-selectate-de-grupurile-de-actiune-loca",
-      "source": "adieuronest",
-      "title": "Introducerea în MySMIS2021+ a fișelor de proiecte selectate de Grupurile de Acțiune Locală — etapa a III-a a mecanismului DLRC",
-      "programme": "Programul Incluziune și Demnitate Socială",
-      "deadline": "2026-11-30",
-      "announced": false,
-      "budget": "201.000 € (valoare totală eligibilă a proiectului) / project (total 194.157.896 €)",
-      "tags": [
-        "autoritati",
-        "incluziune",
-        "ong"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://mfe.gov.ro/ghiduri_pids/poids-ghidul-solicitantului-conditii-specifice-pentru-introducerea-in-mysmis2021-a-fiselor-de-proiecte-selectate-de-grupurile-de-actiune-locala-etapa-a-iii-a-a-mecanismului-dlrc/",
       "first_seen": "2026-09-07"
     },
     {
@@ -151,25 +134,6 @@
       "first_seen": "2026-09-07"
     },
     {
-      "call_id": "adieuronest:ghidul-solicitantului-sprijin-pentru-autoritatile-pu-4",
-      "source": "adieuronest",
-      "title": "Ghidul solicitantului “Sprijin pentru autoritățile publice locale in vederea asigurării de locuințe sociale pentru persoanele vulnerabile – ITI Microregiunea Țara Făgărașului”",
-      "programme": "Programul Incluziune și Demnitate Socială",
-      "deadline": "2026-11-30",
-      "announced": false,
-      "budget": "Data deschiderii: 31 martie 2026 00:00 Data închiderii: 31 august 2026 16:00",
-      "tags": [
-        "autoritati",
-        "companii",
-        "incluziune",
-        "ong",
-        "universitati"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://oportunitati-ue.gov.ro/apel/sprijin-pentru-autoritatile-publice-locale-in-vederea-asigurarii-de-locuinte-sociale-pentru-persoanele-vulnerabile-iti-microregiunea-tara-fagarasului/",
-      "first_seen": "2026-11-30"
-    },
-    {
       "call_id": "adieuronest:granturi-de-functionare-pentru-organizatiile-neguvernamental",
       "source": "adieuronest",
       "title": "Granturi de funcționare pentru organizațiile neguvernamentale din domeniul sănătății — 2027",
@@ -201,63 +165,6 @@
       "match_reason": "Cuvânt cheie potrivit „ong”.",
       "link": "https://www.instaredebine.ro/",
       "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:investitii-in-centrele-de-transfuzie-sanguina-desemnate-coor",
-      "source": "adieuronest",
-      "title": "Investiții în centrele de transfuzie sanguină desemnate coordonator regional/centrele județene de transfuzie sanguină",
-      "programme": "Programul Sănătate",
-      "deadline": "2026-11-30",
-      "announced": false,
-      "budget": "Bugetul total alocat prin Programul Sănătate este de 10.500.00 euro",
-      "tags": [
-        "autoritati",
-        "companii",
-        "ong",
-        "sănătate",
-        "universitati"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
-      "link": "https://oportunitati-ue.gov.ro/apel/investitii-in-centrele-de-transfuzie-sanguina-desemnate-coordonator-regional-centrele-judetene-de-transfuzie-sanguina/",
-      "first_seen": "2026-10-12"
-    },
-    {
-      "call_id": "adieuronest:investitii-in-infrastructura-publica-a-cabinetelor-medicale-",
-      "source": "adieuronest",
-      "title": "Investiții în infrastructura publică a cabinetelor medicale școlare, inclusiv a cabinetelor medicale stomatologice din cadrul unităților de învățământ publice pentru asigurarea accesului copiilor și tinerilor care urmează o formă de învățământ la servicii de calitate (reabilitare/modernizare/dotare)",
-      "programme": "Programul Sănătate",
-      "deadline": "2026-12-03",
-      "announced": false,
-      "budget": "Data deschiderii: 27 martie 2026 17:00 Data închiderii: 16 noiembrie 2026 17:00",
-      "tags": [
-        "autoritati",
-        "companii",
-        "medical",
-        "ong",
-        "sănătate",
-        "universitati"
-      ],
-      "match_reason": "Cuvinte cheie potrivite „sănătate”, „medical”.",
-      "link": "https://oportunitati-ue.gov.ro/apel/investitii-in-infrastructura-publica-a-cabinetelor-medicale-scolare-inclusiv-a-cabinetelor-medicale-stomatologice-din-cadrul-unitatilor-de-invatamant-publice-pentru-asigurarea-accesului-copiilor-si/",
-      "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:noul-bauhaus-european-2026-experienta-locuitorilor-si-sanata",
-      "source": "adieuronest",
-      "title": "Noul Bauhaus European 2026 — experiența locuitorilor și sănătatea în cartiere",
-      "programme": "Orizont Europa — Facilitatea Noul Bauhaus European",
-      "deadline": "2026-12-01",
-      "announced": false,
-      "budget": "aproximativ 5 milioane euro per proiect / project (total 15 milioane euro (buget indicativ))",
-      "tags": [
-        "autoritati",
-        "cercetare",
-        "sanatate",
-        "sănătate"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
-      "link": "https://new-european-bauhaus.europa.eu/calls-proposals_en",
-      "first_seen": "2026-11-30"
     },
     {
       "call_id": "adieuronest:poids-ghidul-solicitantului-aferent-apelului-asistenta-tehni",
@@ -314,23 +221,6 @@
       "match_reason": "Cuvânt cheie potrivit „spital”.",
       "link": "https://oportunitati-ue.gov.ro/apel/programul-national-de-investitii-in-infrastructura-unitatilor-spitalicesti-apel-tip-c-2/",
       "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:ps-centre-arsi-dotare-2026",
-      "source": "adieuronest",
-      "title": "Investiții în infrastructura publică a centrelor de arși și mari arși — dotare",
-      "programme": "Programul Sănătate 2021-2027",
-      "deadline": "2026-11-30",
-      "announced": false,
-      "budget": "185.000.000 € (buget total al apelului)",
-      "tags": [
-        "autoritati",
-        "sanatate",
-        "sănătate"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
-      "link": "https://mfe.gov.ro/ghiduri-ms/",
-      "first_seen": "2026-11-09"
     },
     {
       "call_id": "adieuronest:servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varst-2",
@@ -512,6 +402,21 @@
       "match_reason": "Cuvânt cheie potrivit „cancer”.",
       "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-04",
       "first_seen": "2026-11-30"
+    },
+    {
+      "call_id": "eu_sedia:EuropeAid/188166/DD/ACT/UG",
+      "source": "eu_sedia",
+      "title": "Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda",
+      "programme": "111111",
+      "deadline": "2027-02-09",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "social inclusion"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „social inclusion”.",
+      "link": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=188166",
+      "first_seen": "2026-12-07"
     },
     {
       "call_id": "eu_sedia:HORIZON-BRIDGING-2027-02-05",
