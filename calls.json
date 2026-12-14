@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T16:42:50",
+  "generated_at": "2026-12-14T22:01:16",
   "calls": [
     {
       "call_id": "adieuronest:apeluri-orizont-europa-2027-clusterul-1-sanatate-14-topicuri",
@@ -40,6 +40,23 @@
       "match_reason": "Cuvânt cheie potrivit „sănătate”.",
       "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/11268",
       "first_seen": "2026-09-07"
+    },
+    {
+      "call_id": "adieuronest:dlrc-fise-de-proiecte-selectate-de-grupurile-de-actiune-loca",
+      "source": "adieuronest",
+      "title": "Introducerea în MySMIS2021+ a fișelor de proiecte selectate de Grupurile de Acțiune Locală — etapa a III-a a mecanismului DLRC",
+      "programme": "Programul Incluziune și Demnitate Socială",
+      "deadline": "2027-02-26T16:00",
+      "announced": false,
+      "budget": "201.000 € (valoare totală eligibilă a proiectului) / project (total 194.157.896 €)",
+      "tags": [
+        "autoritati",
+        "incluziune",
+        "ong"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/poids-ghidul-solicitantului-conditii-specifice-pentru-introducerea-in-mysmis2021-a-fiselor-de-proiecte-selectate-de-grupurile-de-actiune-locala-etapa-a-iii-a-a-mecanismului-dlrc/",
+      "first_seen": "2026-12-14"
     },
     {
       "call_id": "adieuronest:fcb-fondul-de-sanatate-bacau",
@@ -167,6 +184,25 @@
       "first_seen": "2026-09-07"
     },
     {
+      "call_id": "adieuronest:pids-consultare-viata-independenta",
+      "source": "adieuronest",
+      "title": "Servicii de viață independentă pentru persoanele cu dizabilități — ghid în consultare publică",
+      "programme": "Programul Incluziune și Demnitate Socială 2021-2027",
+      "deadline": "2026-12-24",
+      "announced": true,
+      "budget": "",
+      "tags": [
+        "autoritati",
+        "incluziune",
+        "ong",
+        "social",
+        "anunțat"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/41954/x",
+      "first_seen": "2026-12-14"
+    },
+    {
       "call_id": "adieuronest:poids-ghidul-solicitantului-aferent-apelului-asistenta-tehni",
       "source": "adieuronest",
       "title": "PoIDS: Ghidul solicitantului aferent apelului „Asistență Tehnică“",
@@ -223,6 +259,60 @@
       "first_seen": "2026-09-07"
     },
     {
+      "call_id": "adieuronest:ps-consultare-doua-apeluri-step",
+      "source": "adieuronest",
+      "title": "Două apeluri STEP din Programul Sănătate, relansate în consultare publică",
+      "programme": "Programul Sănătate 2021-2027",
+      "deadline": "2026-12-21",
+      "announced": true,
+      "budget": "",
+      "tags": [
+        "autoritati",
+        "sanatate",
+        "sănătate",
+        "universitati",
+        "anunțat"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/41919/x",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "call_id": "adieuronest:ps-promovare-importanta-donarii",
+      "source": "adieuronest",
+      "title": "Promovare, informare și conștientizare privind importanța donării",
+      "programme": "Programul Sănătate 2021-2027",
+      "deadline": "2026-12-18T17:00",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "autoritati",
+        "ong",
+        "sanatate",
+        "sănătate"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/41907/x",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "call_id": "adieuronest:ps-unitati-sanitare-pacienti-critici",
+      "source": "adieuronest",
+      "title": "Investiții în unitățile sanitare publice care tratează pacienți critici",
+      "programme": "Programul Sănătate 2021-2027",
+      "deadline": "2026-12-31T17:00",
+      "announced": false,
+      "budget": "",
+      "tags": [
+        "autoritati",
+        "sanatate",
+        "sănătate"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/41907/x",
+      "first_seen": "2026-12-14"
+    },
+    {
       "call_id": "adieuronest:servicii-de-ingrijire-la-domiciliu-pentru-persoanele-varst-2",
       "source": "adieuronest",
       "title": "Servicii de îngrijire la domiciliu pentru persoanele vârstnice — ITI Microregiunea Țara Făgărașului",
@@ -273,23 +363,6 @@
       ],
       "match_reason": "Cuvânt cheie potrivit „incluziune”.",
       "link": "https://www.runv.ro/anunturi.html",
-      "first_seen": "2026-09-07"
-    },
-    {
-      "call_id": "adieuronest:sprijin-pentru-familii-monoparentale-iti-motii-tara-de-piatr",
-      "source": "adieuronest",
-      "title": "Sprijin pentru familii monoparentale – ITI Moții, Țara de Piatră",
-      "programme": "Programul Incluziune și Demnitate Socială 2021-2027, Prioritatea 5",
-      "deadline": "2026-12-31",
-      "announced": false,
-      "budget": "1.032.941 € (buget total al apelului)",
-      "tags": [
-        "autoritati",
-        "incluziune",
-        "ong"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://mfe.gov.ro/consultare-publica-poids-ghidul-solicitantului-sprijin-pentru-familii-monoparentale-iti-motii-tara-de-piatra/",
       "first_seen": "2026-09-07"
     },
     {
