@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T22:01:16",
+  "generated_at": "2026-12-21T12:41:26",
   "calls": [
     {
       "call_id": "adieuronest:apeluri-orizont-europa-2027-clusterul-1-sanatate-14-topicuri",
@@ -46,7 +46,7 @@
       "source": "adieuronest",
       "title": "Introducerea în MySMIS2021+ a fișelor de proiecte selectate de Grupurile de Acțiune Locală — etapa a III-a a mecanismului DLRC",
       "programme": "Programul Incluziune și Demnitate Socială",
-      "deadline": "2027-02-26T16:00",
+      "deadline": "2027-02-26",
       "announced": false,
       "budget": "201.000 € (valoare totală eligibilă a proiectului) / project (total 194.157.896 €)",
       "tags": [
@@ -203,6 +203,24 @@
       "first_seen": "2026-12-14"
     },
     {
+      "call_id": "adieuronest:pids-incluziune-persoane-eliberate-din-inchisoare-2026",
+      "source": "adieuronest",
+      "title": "Sprijin pentru incluziune oferit persoanelor eliberate din închisoare",
+      "programme": "Programul Incluziune și Demnitate Socială 2021–2027",
+      "deadline": "2027-01-29",
+      "announced": false,
+      "budget": "22.305.843 € (16.715.156 € buget UE + 5.590.687 € buget național)",
+      "tags": [
+        "autoritati",
+        "incluziune",
+        "ong",
+        "social"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/",
+      "first_seen": "2026-12-21"
+    },
+    {
       "call_id": "adieuronest:poids-ghidul-solicitantului-aferent-apelului-asistenta-tehni",
       "source": "adieuronest",
       "title": "PoIDS: Ghidul solicitantului aferent apelului „Asistență Tehnică“",
@@ -278,29 +296,11 @@
       "first_seen": "2026-12-14"
     },
     {
-      "call_id": "adieuronest:ps-promovare-importanta-donarii",
-      "source": "adieuronest",
-      "title": "Promovare, informare și conștientizare privind importanța donării",
-      "programme": "Programul Sănătate 2021-2027",
-      "deadline": "2026-12-18T17:00",
-      "announced": false,
-      "budget": "",
-      "tags": [
-        "autoritati",
-        "ong",
-        "sanatate",
-        "sănătate"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
-      "link": "https://www.fonduri-structurale.ro/stiri/41907/x",
-      "first_seen": "2026-12-14"
-    },
-    {
       "call_id": "adieuronest:ps-unitati-sanitare-pacienti-critici",
       "source": "adieuronest",
       "title": "Investiții în unitățile sanitare publice care tratează pacienți critici",
       "programme": "Programul Sănătate 2021-2027",
-      "deadline": "2026-12-31T17:00",
+      "deadline": "2026-12-31",
       "announced": false,
       "budget": "",
       "tags": [
@@ -488,7 +488,7 @@
         "social inclusion"
       ],
       "match_reason": "Cuvânt cheie potrivit „social inclusion”.",
-      "link": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=188166",
+      "link": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188166",
       "first_seen": "2026-12-07"
     },
     {
