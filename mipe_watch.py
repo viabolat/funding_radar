@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-MIPE Calendar Watcher — Seed NGO
-=========================================
+MIPE Calendar Watcher
+=====================
 
 MIPE (Ministerul Investițiilor și Proiectelor Europene) publishes its estimated
 call calendar as a plain webpage/PDF, with no API and no RSS feed. This script
@@ -65,7 +65,7 @@ WATCHED_PAGES = {
     # NOTE: add the specific managing-authority calendar subpages once you've
     # confirmed their exact URLs — e.g. the ones for Programul Incluziune și
     # Demnitate Socială and Programul Regional Nord-Vest, which are more
-    # directly relevant to Seed NGO's mission than the general page.
+    # directly relevant to the organisation's mission than the general page.
     # "incluziune_si_demnitate_sociala": "https://mfe.gov.ro/.../calendar-apeluri-de-proiecte/",
     # "programul_regional_nord_vest": "https://mfe.gov.ro/.../calendar-apeluri-de-proiecte/",
 }
@@ -77,7 +77,7 @@ PAGE_LABELS = {
 
 HASH_STORE_PATH = "mipe_page_hashes.json"
 GITHUB_ISSUE_LABELS = ["mipe-watch"]
-USER_AGENT = "SeedNGO-MIPEWatch/1.0 (+office@example.org)"
+USER_AGENT = "FundingRadar/1.0 (+https://github.com/viabolat/funding_radar)"
 
 RETRY_TOTAL = 5
 RETRY_BACKOFF_FACTOR = 2   # sleeps ~2s, 4s, 8s, 16s, 32s between attempts
