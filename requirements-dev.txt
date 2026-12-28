@@ -5,3 +5,5 @@ beautifulsoup4
 # peaks past 1.5 GB, which a GitHub-hosted runner will not always survive.
 ijson
 pytest
+# Pins the clock in tests; the recorded EU sample has fixed deadlines.
+time-machine
