@@ -6,7 +6,7 @@ Issue. Scraping is organisation-agnostic; matching is a separate per-profile
 step, so one deployment can serve several organisations.
 
 The first tenant — and the profile the numbers in `CLAUDE.md` are calibrated
-against — is **Seed NGO**, an NGO supporting cancer patients
+against — is a sample health NGO
 (complementary and integrative therapies, psychotherapy, emotional support,
 nutrition, prevention). Its profile lives in
 `supabase/migrations/0004_seed_ngo.sql`, the only file that names it.
