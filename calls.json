@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T12:41:26",
+  "generated_at": "2026-12-28T13:57:12",
   "calls": [
     {
       "call_id": "adieuronest:apeluri-orizont-europa-2027-clusterul-1-sanatate-14-topicuri",
@@ -9,7 +9,7 @@
       "programme": "Orizont Europa, Clusterul 1 Sănătate, Programul de lucru 2026-2027",
       "deadline": "2027-02-17",
       "announced": false,
-      "budget": "",
+      "budget": "Nu este publicată în sursa verificată; se citește în ghidul/apelul publicat de finanțator.",
       "tags": [
         "companii",
         "ong",
@@ -20,6 +20,44 @@
       "match_reason": "Cuvânt cheie potrivit „sănătate”.",
       "link": "https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en",
       "first_seen": "2026-11-02"
+    },
+    {
+      "call_id": "adieuronest:apeluri-pentru-depunerea-in-mysmis-a-cererilor-de-fina",
+      "source": "adieuronest",
+      "title": "Apeluri pentru depunerea în MySMIS a Cererilor de finanțare pentru operațiunile selectate de Grupul de Acțiune Locală pentru mediul rural sau pentru orașele și municipiile cu o populație mai mică de 20.000 de locuitori - Regiuni mai puțin dezvoltate",
+      "programme": "Program Incluziune și Demnitate Socială",
+      "deadline": "2028-06-30",
+      "announced": false,
+      "budget": "160.736.843 €",
+      "tags": [
+        "autoritati",
+        "companii",
+        "incluziune",
+        "ong",
+        "universitati"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/ghidul-solicitantului-apeluri-pentru-depunerea-in-mysmis-a-cererilor-de-finantare-pentru-operatiunile-selectate-de-grupul-de-actiune-locala-pentru-mediul-rural-sau-pentru-orasele-si-municipiile-cu-o-p/",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "call_id": "adieuronest:asistenta-tehnica",
+      "source": "adieuronest",
+      "title": "ASISTENȚĂ TEHNICĂ — Programul Incluziune și Demnitate Socială 2021–2027",
+      "programme": "Program Incluziune și Demnitate Socială",
+      "deadline": "2029-09-30",
+      "announced": false,
+      "budget": "180.000.000 €",
+      "tags": [
+        "autoritati",
+        "companii",
+        "incluziune",
+        "ong",
+        "universitati"
+      ],
+      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
+      "link": "https://mfe.gov.ro/pids/ghiduri/",
+      "first_seen": "2026-12-28"
     },
     {
       "call_id": "adieuronest:burse-amu-pentru-stagiul-de-master-2-biologie-si-sanatate-sp",
@@ -132,25 +170,6 @@
       "first_seen": "2026-09-07"
     },
     {
-      "call_id": "adieuronest:ghidul-solicitantului-apeluri-pentru-depunerea-in-mysmis-a-c",
-      "source": "adieuronest",
-      "title": "Ghidul Solicitantului „Apeluri pentru depunerea în MySMIS a Cererilor de finanțare pentru operațiunile selectate de Grupul de Acțiune Locală pentru mediul rural sau pentru orașele și municipiile cu o populație mai mică de 20.000 de locuitori – apelul dedicat regiunilor mai puțin dezvoltate și apelul dedicat regiunii dezvoltate București-Ilfov”",
-      "programme": "Programul Incluziune și Demnitate Socială",
-      "deadline": "2028-06-30",
-      "announced": false,
-      "budget": "Bugetul total alocat acestei intervenții este de 160.736.843 euro",
-      "tags": [
-        "autoritati",
-        "companii",
-        "incluziune",
-        "ong",
-        "universitati"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-apeluri-pentru-depunerea-in-mysmis-a-cererilor-de-finantare-pentru-operatiunile-selectate-de-grupul-de-actiune-locala-pentru-mediul-rural-sau-pentru-orasele-si-municipii/",
-      "first_seen": "2026-09-07"
-    },
-    {
       "call_id": "adieuronest:granturi-de-functionare-pentru-organizatiile-neguvernamental",
       "source": "adieuronest",
       "title": "Granturi de funcționare pentru organizațiile neguvernamentale din domeniul sănătății — 2027",
@@ -184,25 +203,6 @@
       "first_seen": "2026-09-07"
     },
     {
-      "call_id": "adieuronest:pids-consultare-viata-independenta",
-      "source": "adieuronest",
-      "title": "Servicii de viață independentă pentru persoanele cu dizabilități — ghid în consultare publică",
-      "programme": "Programul Incluziune și Demnitate Socială 2021-2027",
-      "deadline": "2026-12-24",
-      "announced": true,
-      "budget": "",
-      "tags": [
-        "autoritati",
-        "incluziune",
-        "ong",
-        "social",
-        "anunțat"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://www.fonduri-structurale.ro/stiri/41954/x",
-      "first_seen": "2026-12-14"
-    },
-    {
       "call_id": "adieuronest:pids-incluziune-persoane-eliberate-din-inchisoare-2026",
       "source": "adieuronest",
       "title": "Sprijin pentru incluziune oferit persoanelor eliberate din închisoare",
@@ -219,25 +219,6 @@
       "match_reason": "Cuvânt cheie potrivit „incluziune”.",
       "link": "https://oportunitati-ue.gov.ro/apel/ghidul-solicitantului-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/",
       "first_seen": "2026-12-21"
-    },
-    {
-      "call_id": "adieuronest:poids-ghidul-solicitantului-aferent-apelului-asistenta-tehni",
-      "source": "adieuronest",
-      "title": "PoIDS: Ghidul solicitantului aferent apelului „Asistență Tehnică“",
-      "programme": "Programul Incluziune și Demnitate Socială",
-      "deadline": "2029-09-30",
-      "announced": false,
-      "budget": "Alocarea financiară a apelului de proiecte este de 180.000.000,00 euro din care: 45.000.000 euro alocare FSE+; 135.000.000 euro cofinanțare…",
-      "tags": [
-        "autoritati",
-        "companii",
-        "incluziune",
-        "ong",
-        "universitati"
-      ],
-      "match_reason": "Cuvânt cheie potrivit „incluziune”.",
-      "link": "https://oportunitati-ue.gov.ro/apel/poids-ghidul-solicitantului-aferent-apelului-asistenta-tehnica/",
-      "first_seen": "2026-09-07"
     },
     {
       "call_id": "adieuronest:programul-mol-pentru-sanatatea-copiilor",
@@ -264,7 +245,7 @@
       "programme": "Programul Național de Investiții în Infrastructura Unităților Spitalicești – PNIIUS",
       "deadline": "2026-12-31",
       "announced": false,
-      "budget": "Data deschiderii: 02 iunie 2025 00:00 Data închiderii: 31 decembrie 2026 00:00",
+      "budget": "3.250.000.000 lei (buget național)",
       "tags": [
         "autoritati",
         "companii",
@@ -277,23 +258,23 @@
       "first_seen": "2026-09-07"
     },
     {
-      "call_id": "adieuronest:ps-consultare-doua-apeluri-step",
+      "call_id": "adieuronest:ps-formare-personal-medical-nou-nascut-consultare-2026",
       "source": "adieuronest",
-      "title": "Două apeluri STEP din Programul Sănătate, relansate în consultare publică",
-      "programme": "Programul Sănătate 2021-2027",
-      "deadline": "2026-12-21",
-      "announced": true,
-      "budget": "",
+      "title": "Formarea personalului medical pentru tratamentul nou-născutului și sugarului cu patologie critică (consultare publică)",
+      "programme": "Programul Sănătate 2021–2027",
+      "deadline": "2027-01-15",
+      "announced": false,
+      "budget": "5.200.000 €",
       "tags": [
         "autoritati",
+        "medical",
         "sanatate",
         "sănătate",
-        "universitati",
-        "anunțat"
+        "universitati"
       ],
-      "match_reason": "Cuvânt cheie potrivit „sănătate”.",
-      "link": "https://www.fonduri-structurale.ro/stiri/41919/x",
-      "first_seen": "2026-12-14"
+      "match_reason": "Cuvinte cheie potrivite „sănătate”, „medical”.",
+      "link": "https://www.fonduri-structurale.ro/stiri/42075/ps-consultare-publica-pe-ghidul-pentru-formarea-personalului-medical-pentru-tratamentul-nou-nascutului-si-sugarului-cu-patologie-critica-complexa",
+      "first_seen": "2026-12-28"
     },
     {
       "call_id": "adieuronest:ps-unitati-sanitare-pacienti-critici",
@@ -302,7 +283,7 @@
       "programme": "Programul Sănătate 2021-2027",
       "deadline": "2026-12-31",
       "announced": false,
-      "budget": "",
+      "budget": "185.000.000 € (buget UE)",
       "tags": [
         "autoritati",
         "sanatate",
@@ -319,7 +300,7 @@
       "programme": "Programul Incluziune și Demnitate Socială 2021-2027",
       "deadline": "2027-01-15",
       "announced": false,
-      "budget": "",
+      "budget": "715.125 €",
       "tags": [
         "autoritati",
         "incluziune",
@@ -337,7 +318,7 @@
       "programme": "Programul Incluziune și Demnitate Socială 2021-2027",
       "deadline": "2027-01-15",
       "announced": false,
-      "budget": "",
+      "budget": "780.960,14 €",
       "tags": [
         "autoritati",
         "incluziune",
