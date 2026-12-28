@@ -1,9 +1,9 @@
 # Radar Finanțări
 
-Watches Romanian and EU funding sources on behalf of **Seed NGO**, an
-NGO supporting cancer patients (complementary and integrative therapies,
-psychotherapy, emotional support, nutrition, prevention), and reports what
-matches by opening a GitHub Issue.
+Watches Romanian and EU funding sources for a non-profit organisation and
+reports each new match by opening a GitHub Issue. The match terms are set in
+`CONFIG` in `funding_radar.py`. The current set covers health, mental health and
+social inclusion, and you can change it to fit a different mission.
 
 Two scheduled GitHub Actions do the watching; a small dashboard reads what they
 found. There is no database, no server and no secret beyond the `GITHUB_TOKEN`
@@ -13,7 +13,7 @@ that Actions provides automatically.
 
 | | Schedule | What it does |
 |---|---|---|
-| `funding_radar.py` | Mondays 05:00 UTC | Fetches the adieuronest.ro CSV feed and the EU Funding & Tenders (SEDIA) API, filters for calls an oncology NGO could actually apply to, writes a digest and opens an Issue for anything new. |
+| `funding_radar.py` | Mondays 05:00 UTC | Fetches the adieuronest.ro CSV feed and the EU Funding & Tenders (SEDIA) API, filters for calls a health-focused NGO could actually apply to, writes a digest and opens an Issue for anything new. |
 | `mipe_watch.py` | Daily 04:00 UTC | Hashes the visible text of the MIPE call calendar. If it changed, opens an Issue asking a human to look. It deliberately does not parse that page. |
 | `web/` | On push | React dashboard for reading and triaging what was reported. |
 
