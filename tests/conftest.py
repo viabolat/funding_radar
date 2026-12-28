@@ -2,14 +2,27 @@
 scripts (funding_radar.py, mipe_watch.py) import as plain modules — they are
 standalone scripts, not a package, so there is nothing to pip install."""
 
+import datetime
 import json
 import sys
 from pathlib import Path
 
 import pytest
+import time_machine
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
+
+# The fixtures are real calls recorded in September 2026. The code drops a call
+# after its deadline, so with the real clock these tests start to fail as the
+# recorded deadlines pass. Every test therefore runs at a fixed time.
+FIXTURE_TIME = datetime.datetime(2026, 9, 10, 12, 0, tzinfo=datetime.timezone.utc)
+
+
+@pytest.fixture(autouse=True)
+def fixed_clock():
+    with time_machine.travel(FIXTURE_TIME):
+        yield
 
 
 class FakeRequest:
