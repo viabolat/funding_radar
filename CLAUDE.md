@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Two standalone Python scripts that watch Romanian and EU funding sources, match every open call against an organisation's configurable profile, and report what fits. Scraping is organisation-agnostic — it collects every live grant; relevance is a separate per-profile step (`match.py`, Phase C). The system is built to serve several organisations from one Supabase warehouse, one `organizations.profile` row each.
 
-The first tenant — and the profile every calibration number in this file is measured against — is Seed NGO, an NGO supporting cancer patients (complementary/integrative therapies, psychotherapy, emotional support, nutrition, prevention). Its identity lives in `supabase/migrations/0004_seed_ngo.sql`, the one file in the repository permitted to name it; nothing else is tenant-specific (`tests/test_detenanting.py` enforces this).
+The first tenant — and the profile every calibration number in this file is measured against — is a sample health NGO (complementary/integrative therapies, psychotherapy, emotional support, nutrition, prevention). Its identity lives in `supabase/migrations/0004_seed_ngo.sql`, the one file in the repository permitted to name it; nothing else is tenant-specific (`tests/test_detenanting.py` enforces this).
 
 Both scripts run only as scheduled GitHub Actions and notify **exclusively by opening GitHub Issues** — no Slack, no Telegram, no SMTP. GitHub's own "watching" emails are the entire notification path. Do not add other delivery channels; that is a deliberate design constraint.
 
@@ -217,7 +217,8 @@ plan itself turned out to be wrong.
 *The plan specified* an organisation profile carrying flat `core_keywords`, `wide_keywords` and
 `context_guards` arrays — one set of terms, applied to every call regardless of source.
 
-*Why that does not hold.* The plan's own acceptance gate for Phase C is that matching Seed NGO's profile against the warehouse returns **exactly** the call_ids today's
+*Why that does not hold.* The plan's own acceptance gate for Phase C is that matching the seed
+NGO's profile against the warehouse returns **exactly** the call_ids today's
 `funding_radar.py --no-state` returns. Merging the Romanian and English lists cannot satisfy
 that gate, because the two were calibrated independently against text in two different
 languages and are not interchangeable:
