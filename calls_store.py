@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Shared calls.json store — Seed NGO
-==========================================
+Shared calls.json store
+=======================
 
 Both watchers write into ONE file, `calls.json`, which is the machine-readable
 feed the staff dashboard reads. The GitHub Issues remain the notification path;
