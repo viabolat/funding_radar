@@ -111,7 +111,8 @@ change-detection-only; a source that failed must never be named in `owned_source
 ## 5. Known-stale docs
 
 - **RESOLVED (identity framing).** `CLAUDE.md` § "What this is" and `README.md` now describe the
-  product — org-agnostic scrape + per-profile match, multi-org warehouse — and name Seed NGO only as the first tenant / calibration baseline, pointing at `0004` as the file that
+  product — org-agnostic scrape + per-profile match, multi-org warehouse — and name the seed
+  NGO only as the first tenant / calibration baseline, pointing at `0004` as the file that
   holds it. Pulled forward from **Phase G** the same way the filtering section was in `71e9ee9`
   (see the §1 table).
 - **Still open, Phase G.** The same "What this is" paragraph states notification is
