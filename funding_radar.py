@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Funding Radar — Seed NGO
-=================================
+Funding Radar
+=============
 
 Pulls open funding calls from two free, confirmed sources:
 
@@ -9,8 +9,8 @@ Pulls open funding calls from two free, confirmed sources:
   2. EU Funding & Tenders     -> Horizon Europe, Erasmus+, LIFE, Digital Europe, EU4Health,
      Portal (SEDIA API)          EIC, and every other centrally-managed EU programme
 
-Filters both for calls relevant to Seed NGO's actual mission — holistic
-support for cancer patients: complementary/integrative therapies, psychotherapy, emotional
+Filters both for calls relevant to the organisation's mission — holistic
+support for patients: complementary/integrative therapies, psychotherapy, emotional
 support, nutrition, and prevention — plus general health/mental-health/social-inclusion
 terms as a wider net. A Romanian row must be BOTH applicable (NGO-eligible category, not
 closed) AND relevant (mission term anywhere, or a broad health term in the title);
@@ -99,7 +99,7 @@ CONFIG = {
         '"social inclusion"',
     ],
 
-    # Seed NGO is an NGO, so a call it cannot apply for is not a lead.
+    # The organisation is an NGO, so a call it cannot apply for is not a lead.
     # Live vocabulary of the `categorii` column is exactly:
     # companii, universitati, autoritati, ong, persoane, scoli, cultura, sanatate.
     "adieuronest_eligible_categories": {"ong", "sanatate"},
@@ -151,7 +151,7 @@ CONFIG = {
         "ong",
     ],
 
-    "user_agent": "SeedNGO-FundingRadar/1.0 (+office@example.org)",
+    "user_agent": "FundingRadar/1.0 (+https://github.com/viabolat/funding_radar)",
 
     "github_issue_labels": ["funding-radar"],
 
